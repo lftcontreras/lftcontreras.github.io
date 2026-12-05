@@ -174,7 +174,7 @@
       'keep if renda_pc > 0', 'gen double income     = renda_pc', 'gen double tax_before = trib_pc', 'gen double cashback   = trib_pc - trib_liq_pc', 'gen double weight     = peso_pes',
       'export delimited income tax_before cashback weight ///', '    using "cenario.csv", replace datafmt'].join(NL);
     const py = ['python incidence.py cenario.csv --output cenario.json ' + BS, '  --source "POF 2024-2025 (IBGE); versão do processamento" ' + BS,
-      '  --scenario "Reforma IBS/CBS 26,5%, cashback LC 214/2025" ' + BS, '  --unit "Pessoa; R$/mês per capita; peso de pessoas"'].join(NL);
+      '  --scenario "Reforma IBS/CBS 28%, cashback LC 214/2025" ' + BS, '  --unit "Pessoa; R$/mês per capita; peso de pessoas"'].join(NL);
     const two = el('div', 'twocol'); two.append(code(t.stataTitle, stata), code(t.pyTitle, py)); wrap.append(two);
     const year = new Date().getFullYear();
     const abnt = 'CONTRERAS, Luis Felipe Tarouquela. Tax Incidence Lab: cashback e incidência tributária. Niterói: PPGE/UFF, ' + year + '. Disponível em: https://lftcontreras.github.io/tax-incidence-lab/. Acesso em: ' + new Date().toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric' }) + '.';
