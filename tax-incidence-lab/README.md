@@ -4,7 +4,7 @@
 
 Ferramenta em Python para analisar a incidência distributiva de um tributo e de sua devolução. Relacionada à agenda de pesquisa de mestrado no PPGE/UFF sobre cashback, cesta básica e regressividade.
 
-**Estado da evidência:** o painel abre com os **resultados preliminares da pesquisa de mestrado**, uma microssimulação estática da reforma tributária do consumo com a POF 2024–2025 (IBGE): sistema atual (ICMS de 2025), reforma IBS/CBS com alíquota de 26,5% e cashback da LC 214/2025. Os arquivos em `data/` contêm apenas agregados por décimo e índices; nenhum microdado é publicado. Os números podem mudar até a versão final da dissertação. O modo demonstrativo usa dados fictícios, sempre identificados como tal.
+**Estado da evidência:** o painel abre com os **resultados preliminares da pesquisa de mestrado**, uma microssimulação estática da reforma tributária do consumo com a POF 2024–2025 (IBGE): sistema atual (ICMS de 2025), reforma IBS/CBS com alíquota de 28% e cashback da LC 214/2025. Os arquivos em `data/` contêm apenas agregados por décimo e índices; nenhum microdado é publicado. Os números podem mudar até a versão final da dissertação. O modo demonstrativo usa dados fictícios, sempre identificados como tal.
 
 ## Executar
 
