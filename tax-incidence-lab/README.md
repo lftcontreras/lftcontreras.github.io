@@ -2,9 +2,9 @@
 
 **Luis Felipe Tarouquela Contreras · Economia aplicada, tributação e desigualdade**
 
-Ferramenta em Python para analisar a incidência distributiva de um tributo e de sua devolução. Relacionada à agenda de pesquisa de mestrado no PPGE/UFF sobre cashback, cesta básica e regressividade com a POF 2017–2018.
+Ferramenta em Python para analisar a incidência distributiva de um tributo e de sua devolução. Relacionada à agenda de pesquisa de mestrado no PPGE/UFF sobre cashback, cesta básica e regressividade.
 
-**Estado da evidência:** este projeto oferece código verificável e um painel para carregar resultados. Não contém resultados empíricos da dissertação nem constitui sua replicação. As tabelas, o tratamento dos microdados e as regras dos cenários precisam ser incorporados para essa finalidade. Dados artificiais aparecem nos testes e no modo demonstrativo do painel, sempre identificados como fictícios.
+**Estado da evidência:** o painel abre com os **resultados preliminares da pesquisa de mestrado**, uma microssimulação estática da reforma tributária do consumo com a POF 2024–2025 (IBGE): sistema atual (ICMS de 2025), reforma IBS/CBS com alíquota de 28% e cashback da LC 214/2025. Os arquivos em `data/` contêm apenas agregados por décimo e índices; nenhum microdado é publicado. Os números podem mudar até a versão final da dissertação. O modo demonstrativo usa dados fictícios, sempre identificados como tal.
 
 ## Executar
 
@@ -46,6 +46,22 @@ Uma alteração na cesta básica muda a construção de `tax_before`; não pode 
 ## Validação
 
 Os testes verificam Gini conhecido, proporcionalidade, imposto uniforme regressivo, cashback focalizado, empates, invariância à escala dos pesos, imposto líquido zero e rejeição de entradas inválidas. Eles validam o módulo, não a especificação empírica da dissertação.
+
+## Resultados da pesquisa (`data/`)
+
+| Indicador | Sistema atual | Reforma sem cashback | Reforma com cashback |
+|---|---|---|---|
+| Kakwani | −0,120 | −0,102 | −0,091 |
+| Carga no 1º décimo (% da renda) | 19,5 | 13,9 | 10,1 |
+| Carga no 10º décimo (% da renda) | 7,0 | 5,6 | 5,6 |
+
+Gini da renda per capita: 0,504. População elegível ao cashback: 10,3%. A reforma com cashback reduz a regressividade em 24% em relação ao sistema atual. Unidade: pessoa, renda e tributo per capita (R$/mês), pesos de expansão de pessoas; excluídas 4 unidades de consumo com renda nula (menos de 0,01% da população). Os agregados foram gerados por `incidence.py` a partir da base da simulação em Stata e conferidos com as tabelas do Stata (diferenças só na segunda casa decimal, pela divisão exata dos décimos).
+
+Os quatro cenários ficam em `data/manifest.json`: efeito do cashback dentro da reforma, do sistema atual à reforma com cashback, reforma sem cashback e sistema atual.
+
+## Como citar
+
+CONTRERAS, Luis Felipe Tarouquela. **Tax Incidence Lab**: cashback e incidência tributária. Niterói: PPGE/UFF, 2026. Disponível em: https://lftcontreras.github.io/tax-incidence-lab/.
 
 ## Pesquisa
 
